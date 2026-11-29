@@ -1,6 +1,7 @@
 # AIPhotoStudioSUBMISSION
 CS651 Group 2's Submission repository.
-##DISCLAIMER: The code was split among two different GitHub repositories which will be linked to in the wiki in the code section and when showing the issues. Those repositories are public and are viewable. 
+
+## DISCLAIMER: The code was split among two different GitHub repositories which will be linked to in the wiki in the code section and when showing the issues. Those repositories are public and are viewable. 
 # Project 2
 
 [![CI](https://github.com/bhushannakhate/project-2/actions/workflows/ci.yml/badge.svg)](https://github.com/bhushannakhate/project-2/actions/workflows/ci.yml)
