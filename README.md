@@ -12,7 +12,7 @@ Maintainable Express 5 API for the AI Photo Studio application. Firebase/Firesto
 - **API service:** https://project-2-api-m5lsuu6ouq-uc.a.run.app
 - **Project:** `project-2-pinboard-2026`
 - **Region:** `us-central1`
-- **UI and API (single Cloud Run image):** https://project-2-api-m5lsuu6ouq-uc.a.run.app
+- **Link to the deployed website:** https://project-2-api-m5lsuu6ouq-uc.a.run.app
 - **Firebase Hosting fallback:** https://project-2-pinboard-2026.web.app
 
 See [DEPLOYMENT.md](DEPLOYMENT.md) for the complete two-project deployment
